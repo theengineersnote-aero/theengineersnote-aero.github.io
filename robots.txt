@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theengineersnote.com/sitemap.xml
