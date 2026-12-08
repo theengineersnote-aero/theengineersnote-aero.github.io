@@ -164,3 +164,15 @@
   .case-list .d { display: block; color: var(--muted); font-size: 14px; }
   .prose ul.official, .prose ul.clips { padding-left: 0; }
   .prose .official li, .prose .clips li { margin: 0; }
+
+/* case pages: subscribe, merch card, next case (12/7) */
+.subscribe { margin: 16px 0 0; }
+.subscribe a { font-weight: 700; color: var(--yellow); }
+.case-merch { display: grid; grid-template-columns: minmax(0, 220px) 1fr; gap: 14px; align-items: center; }
+.case-merch p { margin: 0; color: var(--line); font-size: 14px; }
+.case-merch p a { color: var(--yellow); }
+@media (max-width: 420px) { .case-merch { grid-template-columns: 1fr; } .case-merch .product { max-width: 220px; } }
+.next-case { margin: 28px 0 0; }
+.next-case a { display: block; padding: 14px; background: var(--panel); border: 2px solid var(--line-dim); border-radius: 3px; text-decoration: none; font-weight: 700; }
+.next-case a:hover, .next-case a:focus-visible { border-color: var(--yellow); outline: none; }
+.next-case span { display: block; font-family: var(--label); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--yellow); margin-bottom: 4px; }
