@@ -176,3 +176,4 @@
 .next-case a { display: block; padding: 14px; background: var(--panel); border: 2px solid var(--line-dim); border-radius: 3px; text-decoration: none; font-weight: 700; }
 .next-case a:hover, .next-case a:focus-visible { border-color: var(--yellow); outline: none; }
 .next-case span { display: block; font-family: var(--label); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--yellow); margin-bottom: 4px; }
+.memorial { margin: 24px 0 0; padding: 10px 14px; border-left: 3px solid var(--line-dim); color: var(--line); font-style: italic; }
